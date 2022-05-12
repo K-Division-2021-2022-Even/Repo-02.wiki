@@ -36,10 +36,10 @@ Step 1: Prepare a list of of design objectives
 |3|Clock should be Semi-automatic|
 |4|Clock should be portable|
 |5|Clock should use battery power supply|
+|6|Clock should have light|                                                                                                                                                                                                    
+                                                                                                                                                       ### Problem definition version 1.1 :
 
-### Problem definition version 1.1 :
-
-Design a semi-automatic analog table clock which uses battery power supply,it should be portable.
+Design a semi-automatic analog table clock which uses battery power supply,it should have lightweight and should be portable.
 
 ## 1.3 Identify constraints
 
@@ -54,7 +54,7 @@ Step 1: Prepare a list of design constraints
 
 ### Problem definition version 1.2 : 
 
-Design a semi-automatic analog table clock which uses battery power supply,it should be portable.Its dimension should be within 1ft*1ft which has 12-hour clock format,budget should be within 4000 rupees and should be delivered within 3 months.
+Design a semi-automatic analog table clock which uses battery power supply,it should have lightweight and should be portable.Its dimension should be within 1ft*1ft which has 12-hour clock format,budget should be within 4000 rupees and should be delivered within 3 months.
 
 ## 1.4 Establish functions :
 
@@ -62,4 +62,15 @@ Step 1: Prepare a list of design functions
 
 |Sl.no|Functions|
 |----|----|
+|1|Clock should display day|
+|2|Clock should have fancy lights|
+|3|It should provide facility to set time|
+|4|Clock should play a music after every 15 mins|
+|5|Accurate time should be displayed|
+|6|It should work for 24/7|
+
+### Problem definition version 1.3 : 
+
+Design a semi-automatic analog table clock which uses battery power supply,it should have lightweight and should be portable.Its dimension should be within 1ft*1ft which has 12-hour clock format,budget should be within 4000 rupees and should be delivered within 3 months.Accurate time and day should be displayed,it should provide facility to set time and should work for 24/7,it should have fancy lights and should play a music after every 15 mins. 
+
 
