@@ -8,16 +8,16 @@ Need statement : Mechanical clock
 |3|Should it display day, month and year? |display date |Function|
 |4|Dimension of the clock? |It should be within 1ft*1ft |Constraint|
 |5|Do you need fancy lights? |yes |Function|
-|6|Should we use battery power or direct power supply? |Battery |
-|7|Whether it should be 24-hour clock or 12-hour clock format?|12-hour format|
+|6|Should we use battery power or direct power supply? |Battery |Objective|
+|7|Whether it should be 24-hour clock or 12-hour clock format?|12-hour format |constraint|
 |8|Should it display temperature?|no|
-|9|what is the budget?|4000|
-|10|Should we set alarm in analog clock?|
-|11|Should the clock have light or heavy weight?|
-|12|Do you need portable analog clock?|
-|13|Should we set a reminder after every hour?|
-|14|What is the time limit to deliver the clock?|
-|15|Do you want clock to be fully automatic or semiautomatic?|
-|16|Do you need music for particular time?|
-|17|Should it display accurate time?|
-|18|What should be the efficiency of the clock?|
+|9|what is the budget?|4000|constraint|
+|10|Should we set alarm in analog clock?|it should have facility to set time |Function|
+|11|Should the clock have light or heavy weight?|lightweight |Objective|
+|12|Do you need fixed portable analog clock? |portable |Objective|
+|13|Should we set a reminder after every hour?|no|
+|14|What is the time limit to deliver the clock?|within 3 months |Constraint|
+|15|Do you want clock to be fully automatic or semiautomatic? |semiautomatic |Objective|
+|16|Do you need music for particular time?|after every 15 mins |Function|
+|17|Should it display accurate time?|yes |Function|
+|18|What should be the efficiency of the clock? |24/7 |Function|
