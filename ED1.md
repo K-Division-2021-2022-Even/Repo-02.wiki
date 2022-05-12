@@ -2,7 +2,7 @@
 
 ### Need statement : Mechanical clock
 
-1.1 Questions and answer
+## 1.1 Questions and answer
 
 | Sl.no |Questions |Answers |Objective/Function/Constraint| 
 |-----|---------|-------|-----------------------------|
