@@ -31,4 +31,8 @@ Step 1: Prepare a list of of design objectives
 
 | Sl.no |Objectives |
 |----|--------------------------------|
-
+|1|It should be Analog clock|
+|2|It should be Table clock|
+|3|Clock should be Semi-automatic|
+|4|Clock should be portable|
+|5|Clock should use battery power supply|
