@@ -23,7 +23,7 @@
 |15|Do you want clock to be fully automatic or semiautomatic? |semiautomatic |Objective|
 |16|Do you need music for particular time?|after every 15 mins |Function|
 |17|Should it display accurate time?|yes |Function|
-|18|What should be the efficiency of the clock? |24/7 |Fun|
+|18|What should be the efficiency of the clock? |24/7 |Function|
 
 ## 1.2 Identifying Client's Objectives
 
@@ -46,7 +46,20 @@ Design a semi-automatic analog table clock which uses battery power supply,it sh
 Step 1: Prepare a list of design constraints
 
 |Sl.no |Constraints|
-|----|----------------|
+|----|------|
 |1|Dimension should be within 1ft*1ft|
-|2|Clock should have 12-hour format|
+|2|Clock should have 12-hour clock format|
 |3|Cost should be within 4000 rupees|
+|4|Clock should be delivered within 3 months|
+
+### Problem definition version 1.2 : 
+
+Design a semi-automatic analog table clock which uses battery power supply,it should be portable.Its dimension should be within 1ft*1ft which has 12-hour clock format,budget should be within 4000 rupees and should be delivered within 3 months.
+
+## 1.4 Establish functions :
+
+Step 1: Prepare a list of design functions
+
+|Sl.no|Functions|
+|----|----|
+
