@@ -37,7 +37,7 @@ Step 1: Prepare a list of of design objectives
 |4|Clock should be portable|
 |5|Clock should use battery power supply|
 |6|Clock should have light|                                                                                                                                                                                                    
-                                                                                                                                                       ### Problem definition version 1.1 :
+                                                                                                                                                      Problem definition version 1.1 :
 
 Design a semi-automatic analog table clock which uses battery power supply,it should have lightweight and should be portable.
 
