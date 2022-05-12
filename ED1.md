@@ -1,7 +1,10 @@
-Need statement : Mechanical clock
+# 1.Problem definition
 
+### Need statement : Mechanical clock
 
-|Sl No|Questions |Answers |Objective/Function/Constraint| 
+1.1 Questions and answer
+
+| Sl.no |Questions |Answers |Objective/Function/Constraint| 
 |-----|---------|-------|-----------------------------|
 |1|Do you want analog or digital clock? |Analog |Objective|
 |2|Do you prefer wall hanging clock or table clock? |Table clock |Objective|
@@ -21,3 +24,11 @@ Need statement : Mechanical clock
 |16|Do you need music for particular time?|after every 15 mins |Function|
 |17|Should it display accurate time?|yes |Function|
 |18|What should be the efficiency of the clock? |24/7 |Function|
+
+1.2 Identifying Client's Objectives
+
+Step 1: Prepare a list of of design objectives
+
+| Sl.no |Objectives |
+|----|--------------------------------|
+
