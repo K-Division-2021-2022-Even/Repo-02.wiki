@@ -25,7 +25,7 @@
 |17|Should it display accurate time?|yes |Function|
 |18|What should be the efficiency of the clock? |24/7 |Function|
 
-1.2 Identifying Client's Objectives
+### 1.2 Identifying Client's Objectives
 
 Step 1: Prepare a list of of design objectives
 
@@ -36,3 +36,7 @@ Step 1: Prepare a list of of design objectives
 |3|Clock should be Semi-automatic|
 |4|Clock should be portable|
 |5|Clock should use battery power supply|
+
+### Problem definition version 1.1 :
+
+Design a semi-automatic analog table clock which uses battery power supply,it should be portable.
