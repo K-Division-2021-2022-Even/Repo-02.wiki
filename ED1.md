@@ -52,10 +52,11 @@ Step 1: Prepare a list of design constraints
 |2|Clock should have 12-hour clock format|
 |3|Cost should be within 4000 rupees|
 |4|Clock should be delivered within 3 months|                                                                                                                                                                                                                                   
-|5|It should work for 24/7
-Problem definition version 1.2 : 
+|5|It should work for 24/7|
 
-Design a semi-automatic analog table clock which uses battery power supply,it should have lightweight and should be portable.Its dimension should be within 1ft*1ft which has 12-hour clock format,budget should be within 4000 rupees and should be delivered within 3 months.
+### Problem definition version 1.2 : 
+
+Design a semi-automatic analog table clock which uses battery power supply,it should have lightweight and should be portable.Its dimension should be within 1ft*1ft which has 12-hour clock format,it should work for 24/7,budget should be within 4000 rupees and should be delivered within 3 months.
 
 ## 1.4 Establish functions :
 
@@ -68,10 +69,9 @@ Step 1: Prepare a list of design functions
 |3|It should provide facility to set time|
 |4|Clock should play a music after every 15 mins|
 |5|Accurate time should be displayed|
-|6|It should work for 24/7|
 
 ### Problem definition version 1.3 : 
 
-Design a semi-automatic analog table clock which uses battery power supply,it should have lightweight and should be portable.Its dimension should be within 1ft*1ft which has 12-hour clock format,budget should be within 4000 rupees and should be delivered within 3 months.Accurate time and day should be displayed,it should provide facility to set time and should work for 24/7,it should have fancy lights and should play a music after every 15 mins. 
+Design a semi-automatic analog table clock which uses battery power supply,it should have lightweight and should be portable.Its dimension should be within 1ft*1ft which has 12-hour clock format,it should work for 24/7,budget should be within 4000 rupees and should be delivered within 3 months.Accurate time and day should be displayed,it should provide facility to set time,it should have fancy lights and should play a music after every 15 mins. 
 
 
