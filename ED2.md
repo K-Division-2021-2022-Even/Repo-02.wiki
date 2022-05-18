@@ -17,4 +17,4 @@
 |11|   | Provide stand|
 
 ## Function Tree
-
+![exploration](https://user-images.githubusercontent.com/105029382/168989574-a04d6625-8def-48bc-902d-98c27ad35b40.jpg)
