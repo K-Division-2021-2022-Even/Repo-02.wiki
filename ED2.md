@@ -17,6 +17,9 @@
 |11|   | Provide stand|
 
 ## Function Tree
-![exploration2](https://user-images.githubusercontent.com/105029382/168990725-bdc094d0-8ded-430a-9175-e3c879f26da9.jpg)
+![‪E:\exploration5.jpg](‪E:\exploration5.jpg)
+
+##Function Clustering
+![‪E:\exploration4..jpg](‪E:\exploration4..jpg)
 
 
