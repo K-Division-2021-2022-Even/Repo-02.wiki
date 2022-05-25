@@ -19,10 +19,8 @@
 13 |   | Provide stand|
 14 |   | casing|
 
-## Function Tree
-![‪E:\exploration5.jpeg](‪E:\exploration5.jpeg)
+##Function tree
+![exploration5](https://user-images.githubusercontent.com/105029382/170198515-38d5d82b-1ecd-4e00-ac2e-5bd74491b776.jpg)
 
 ##Function Clustering
-![‪E:\exploration4..jpeg](‪E:\exploration4..jpeg)
-
-
+![exploration4](https://user-images.githubusercontent.com/105029382/170198664-fd4d761d-d883-4d22-b37e-45178664fc3c.jpg)
