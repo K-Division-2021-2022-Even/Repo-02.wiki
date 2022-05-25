@@ -17,9 +17,9 @@
 |11|   | Provide stand|
 
 ## Function Tree
-![‪E:\exploration5.jpg](‪E:\exploration5.jpg)
+![‪E:\exploration5.jpeg](‪E:\exploration5.jpeg)
 
 ##Function Clustering
-![‪E:\exploration4..jpg](‪E:\exploration4..jpg)
+![‪E:\exploration4..jpeg](‪E:\exploration4..jpeg)
 
 
